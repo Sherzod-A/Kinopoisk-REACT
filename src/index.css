@@ -1,0 +1,27 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import "tailwindcss";
+
+:root{
+  font-family: 'Fira sans';
+  color-scheme: dark;
+  --swiper-navigation-size: 60px; 
+  
+}
+.swiper {
+  overflow: hidden !important;
+}
+
+.swiper-wrapper {
+  scrollbar-width: none; /* Для Firefox */
+  -ms-overflow-style: none; /* Для IE/Edge */
+}
+
+.swiper-wrapper::-webkit-scrollbar {
+  display: none; /* Для Chrome/Safari */
+}
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 90px !important; /* Увеличивает размер самой стрелочки */
+}
